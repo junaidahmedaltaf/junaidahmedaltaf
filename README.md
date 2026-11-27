@@ -15,7 +15,7 @@ Karachi, Pakistan
 
 ## About
 
-I'm a frontend developer with 3+ years of experience building web applications with React.js and Next.js and cross-platform mobile apps with React Native. My day-to-day work is TypeScript, reusable component design, REST API integration with TanStack Query and Axios, and responsive interfaces built with Tailwind CSS.
+I'm a frontend developer with 4+ years of experience building web applications with React.js and Next.js and cross-platform mobile apps with React Native. My day-to-day work is TypeScript, reusable component design, REST API integration with TanStack Query and Axios, and responsive interfaces built with Tailwind CSS.
 
 Most of my professional work lives in private client repositories, so the projects below link to live sites where available.
 
